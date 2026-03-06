@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Menu</title>
+<link rel="stylesheet" href="fourtwin.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <a href="fourtwin.html" class="back-btn">Back</a>
+
+
+<!-- Floating Particles -->
+<div class="particles"></div>
+
+<section class="menu-hero">
+    <h1>Our Signature Menu</h1>
+    <p>Refreshing taste crafted with tradition</p>
+</section>
+
+<section class="menu-section">
+
+    <div class="menu-card">
+        <img src="drink1.jpg" alt="">
+        <h2>Classic Grape</h2>
+        <p>Rich natural grape flavor</p>
+        <span>₹50</span>
+    </div>
+
+    <div class="menu-card">
+        <img src="drink2.jpg" alt="">
+        <h2>Mint Lemon</h2>
+        <p>Fresh mint with citrus touch</p>
+        <span>₹40</span>
+    </div>
+
+    <div class="menu-card">
+        <img src="drink3.jpg" alt="">
+        <h2>Rose Milk</h2>
+        <p>Sweet and creamy delight</p>
+        <span>₹45</span>
+    </div>
+
+    <div class="menu-card">
+        <img src="drink4.jpg" alt="">
+        <h2>Natural Special</h2>
+        <p>Our premium signature blend</p>
+        <span>₹60</span>
+    </div>
+
+</section>
+
+<script>
+const cards = document.querySelectorAll(".menu-card");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>

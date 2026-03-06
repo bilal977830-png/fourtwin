@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Reviews</title>
+<link rel="stylesheet" href="fourtwin.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <a href="fourtwin.html" class="back-btn">Back</a>
+
+
+<div class="particles"></div>
+
+<section class="review-hero">
+    <h1>What Our Customers Say</h1>
+    <p>Real experiences. Real taste.</p>
+</section>
+
+<section class="review-container">
+
+    <div class="review-card">
+        <h3>Arjun K</h3>
+        <div class="stars">★★★★★</div>
+        <p>Absolutely refreshing and authentic taste. The grape flavor is unmatched!</p>
+    </div>
+
+    <div class="review-card">
+        <h3>Meera S</h3>
+        <div class="stars">★★★★★</div>
+        <p>Premium quality and amazing service. Definitely my favorite drink spot.</p>
+    </div>
+
+    <div class="review-card">
+        <h3>Rahul P</h3>
+        <div class="stars">★★★★☆</div>
+        <p>Loved the mint lemon. Fresh and perfectly balanced sweetness.</p>
+    </div>
+
+</section>
+
+
+
+<script>
+const cards = document.querySelectorAll(".review-card");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>

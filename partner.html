@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partner With Us</title>
+<link rel="stylesheet" href="fourtwin.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <a href="fourtwin.html" class="back-btn">Back</a>
+
+
+<div class="particles"></div>
+
+<!-- HERO -->
+<section class="partner-hero">
+    <h1>Become Our Partner</h1>
+    <p>Grow your business with our premium brand</p>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+
+    <div class="benefit-card">
+        <h3>High Brand Value</h3>
+        <p>Join a fast-growing premium beverage brand with strong customer loyalty.</p>
+    </div>
+
+    <div class="benefit-card">
+        <h3>Marketing Support</h3>
+        <p>We provide digital and offline marketing assistance for our partners.</p>
+    </div>
+
+    <div class="benefit-card">
+        <h3>Attractive Margins</h3>
+        <p>Enjoy competitive profit margins and scalable growth opportunities.</p>
+    </div>
+
+</section>
+
+<!-- PLANS -->
+<section class="plans">
+    <h2>Partnership Plans</h2>
+
+    <div class="plan-container">
+
+        <div class="plan-card">
+            <h3>Distributor</h3>
+            <p>Supply products in your region</p>
+            <span>Investment: ₹1L+</span>
+        </div>
+
+        <div class="plan-card highlight">
+            <h3>Franchise</h3>
+            <p>Open your own branded outlet</p>
+            <span>Investment: ₹5L+</span>
+        </div>
+
+        <div class="plan-card">
+            <h3>Retail Partner</h3>
+            <p>Sell our products in your store</p>
+            <span>Investment: ₹50K+</span>
+        </div>
+
+    </div>
+</section>
+
+
+<script>
+const cards = document.querySelectorAll(".benefit-card, .plan-card");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>

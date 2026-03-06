@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Outlets</title>
+<link rel="stylesheet" href="fourtwin.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <a href="fourtwin.html" class="back-btn">Back</a>
+
+<div class="particles"></div>
+
+<section class="outlet-hero">
+    <h1>Our Premium Outlets</h1>
+    <p>Experience the authentic taste near you</p>
+</section>
+
+<section class="outlet-container">
+
+    <div class="outlet-card">
+        <h2>Trivandrum</h2>
+        <p>MLA Road, Manacaud</p>
+        <p>+91 90484 40100</p>
+        <button>View Location</button>
+    </div>
+
+    <div class="outlet-card">
+        <h2>Kollam</h2>
+        <p>Main Junction Road</p>
+        <p>+91 98765 43210</p>
+        <button>View Location</button>
+    </div>
+
+    <div class="outlet-card">
+        <h2>Kochi</h2>
+        <p>MG Road, Ernakulam</p>
+        <p>+91 91234 56789</p>
+        <button>View Location</button>
+    </div>
+
+</section>
+
+<script>
+const cards = document.querySelectorAll(".outlet-card");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
